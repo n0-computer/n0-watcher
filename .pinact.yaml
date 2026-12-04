@@ -15,10 +15,8 @@ rules:
           ActionName == "arqu/setup-ndk"
   - ignore: true
     conditions:
-      # fork of obi1kenobi/cargo-semver-checks-action (now v2.9). Check if the
-      # baseline feature landed upstream.
       - expr: |
-          ActionName == "n0-computer/cargo-semver-checks-action"
+          ActionRepoOwner == "n0-computer"
   - min_age: 0
     conditions:
       # v4.0.2+ stops installing the `tools` SDK package, which Google no
