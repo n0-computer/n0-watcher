@@ -35,7 +35,7 @@ missing_debug_implementations = "warn"
 unexpected_cfgs = { level = "warn", check-cfg = ["cfg(watcher_docsrs)", "cfg(watcher_loom)"] }
 
 [lints.clippy]
-unused-async = "warn"
+unused_async = "warn"
 
 [profile.release]
 debug = true
